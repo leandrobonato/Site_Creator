@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block titulo %}Projetos — {{ titulo_site }}{% endblock %}
+{% block conteudo %}
+<section class="secao">
+    <h1>Projetos</h1>
+    <div class="grade-cartoes">
+        {% for projeto in projetos %}
+        <div class="cartao">
+            <h3>{{ projeto.titulo }}</h3>
+            <p>{{ projeto.descricao }}</p>
+            <a href="{{ projeto.link }}" class="link-cartao">Ver projeto &rarr;</a>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titulo %}Serviços — {{ titulo_site }}{% endblock %}
+{% block conteudo %}
+<section class="secao">
+    <h1>Serviços</h1>
+    <div class="grade-cartoes">
+        {% for servico in servicos %}
+        <div class="cartao">
+            <h3>{{ servico.titulo }}</h3>
+            <p>{{ servico.descricao }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

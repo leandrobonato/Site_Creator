@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block titulo %}Página não encontrada — {{ titulo_site }}{% endblock %}
+{% block conteudo %}
+<section class="secao secao-estreita secao-centralizada">
+    <h1>404</h1>
+    <p>A página que você procura não existe ou foi movida.</p>
+    <a href="{{ url_for('home') }}" class="botao botao-primario">Voltar ao início</a>
+</section>
+{% endblock %}

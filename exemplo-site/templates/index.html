@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block titulo %}{{ titulo_site }} — Início{% endblock %}
+{% block conteudo %}
+<section class="hero">
+    <div class="hero-conteudo">
+        <h1>{{ titulo_site }}</h1>
+        <p class="hero-subtitulo">{{ descricao_site }}</p>
+        <div class="hero-acoes">
+            <a href="{{ url_for('servicos') }}" class="botao botao-primario">Ver serviços</a>
+            <a href="{{ url_for('contato') }}" class="botao botao-secundario">Fale comigo</a>
+        </div>
+    </div>
+</section>
+
+<section class="secao">
+    <h2>Por que este site?</h2>
+    <div class="grade-cartoes">
+        <div class="cartao">
+            <h3>100% Python</h3>
+            <p>Backend construído do zero com Flask, sem frameworks pesados.</p>
+        </div>
+        <div class="cartao">
+            <h3>Rotas &amp; Formulários</h3>
+            <p>Páginas dinâmicas e um formulário de contato com validação real.</p>
+        </div>
+        <div class="cartao">
+            <h3>Pronto para deploy</h3>
+            <p>Já vem com Procfile e requirements.txt para publicar no Heroku.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
